@@ -1,6 +1,6 @@
 {
   "name": "Faysal Ahamed",
-  "title": "Senior Full-stack Web Developer",
+  "title": "Full-stack Web & Android Developer",
   "avatar": "/assets/images/avatar.jpg",
   "contact": [
     {
@@ -40,7 +40,7 @@
       "icon": "location"
     }
   ],
-  "about": "Full-stack web developer with 12+ years of experience building web applications, SaaS platforms, and business software with PHP, Laravel, Livewire, and modern JavaScript. I use AI coding agents in my daily workflow to ship faster while keeping code clean, tested, and maintainable.",
+  "about": "I build web and Android apps. I have 12+ years of experience building web applications, SaaS platforms, and business software with PHP, Laravel, Livewire, and modern JavaScript. I use AI coding agents in my daily workflow to ship faster while keeping code clean, tested, and maintainable.",
   "devSetup": {
     "os": "Ubuntu 26.04",
     "ide": "VS Code, Anti Gravity",

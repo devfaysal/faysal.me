@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Faysal Ahamed | Full-stack Web Developer</title>
+    <title>Faysal Ahamed | Web &amp; Android Developer</title>
     <link>https://faysal.me</link>
-    <description>I’m a full-stack web developer who loves working with PHP, JavaScript, Laravel, Vue and WordPress.</description>
+    <description>I build web and Android apps. I have 12+ years of experience building web applications, SaaS platforms, and business software with PHP, Laravel, Livewire, and modern JavaScript. I leverage AI coding agents in my daily workflow to ship faster while keeping code clean, tested, and maintainable.</description>
     <language>en-US</language>
     <atom:link href="https://faysal.me/feed.xml" rel="self" type="application/rss+xml" />
     

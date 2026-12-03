@@ -108,6 +108,11 @@ export function loadData() {
   return { site, categories: categoriesData, resume, aboutMeta, aboutHtml, posts };
 }
 
+const socialCover = {
+  path: '/assets/images/social-cover-v1.jpg',
+  alt: 'Faysal Ahamed, Web & Android Developer at faysal.me, beside emerald paper code brackets.',
+};
+
 function renderLayout({ site, title, description, url, activeNav, content, ogType = 'website', extraMeta = '', jsonLd = null, isProd = false, cssFile = null, jsFile = null }) {
   const pageTitle = title ? `${title} | ${site.name}` : site.title;
   const pageDesc = description || site.heroSubtitle;
@@ -185,17 +190,22 @@ function renderLayout({ site, title, description, url, activeNav, content, ogTyp
   <meta property="og:url" content="${canonical}">
   <meta property="og:title" content="${pageTitle}">
   <meta property="og:description" content="${pageDesc}">
-  <meta property="og:image" content="${site.url}${site.author.avatar}">
+  <meta property="og:image" content="${site.url}${socialCover.path}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${socialCover.alt}">
   <meta property="og:site_name" content="${site.name}">
   ${extraMeta}
   
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@devfaysal">
   <meta name="twitter:creator" content="@devfaysal">
   <meta name="twitter:title" content="${pageTitle}">
   <meta name="twitter:description" content="${pageDesc}">
-  <meta name="twitter:image" content="${site.url}${site.author.avatar}">
+  <meta name="twitter:image" content="${site.url}${socialCover.path}">
+  <meta name="twitter:image:alt" content="${socialCover.alt}">
   
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -771,7 +781,7 @@ export function renderPage(url, options = {}) {
         "url": site.url,
         "image": `${site.url}${site.author.avatar}`
       },
-      "image": `${site.url}${site.author.avatar}`,
+      "image": `${site.url}${socialCover.path}`,
       "articleSection": postMatch.categories.map(c => c.name).join(', ')
     };
 
