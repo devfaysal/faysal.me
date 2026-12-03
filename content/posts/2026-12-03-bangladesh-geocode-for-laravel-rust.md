@@ -1,6 +1,6 @@
 ---
 title: "Bringing Bangladesh Geocode to Laravel Rust"
-date: "2026-12-03"
+date: "2026-12-03T09:35:30+06:00"
 slug: "bangladesh-geocode-for-laravel-rust"
 categories: ["Programming"]
 excerpt: "My Bangladesh Geocode package is now available as a Rust crate. Follow one address from Chattagram to Subil in a Laravel Rust application."

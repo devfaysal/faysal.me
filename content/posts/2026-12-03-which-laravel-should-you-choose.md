@@ -1,6 +1,6 @@
 ---
 title: "Which Laravel Should You Choose? PHP, Rust, or Go?"
-date: "2026-12-03"
+date: "2026-12-03T20:41:19+06:00"
 slug: "which-laravel-should-you-choose"
 categories: ["Programming"]
 excerpt: "I brought Bangladesh Geocode to Rust and Go. For my next business app, I’d still start with Laravel PHP. Here’s what would change my mind."

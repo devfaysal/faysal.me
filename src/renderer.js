@@ -84,7 +84,7 @@ export function loadData() {
       ? data.categories
       : (data.category ? [data.category] : []);
     const cats = rawCats.map(resolveCategory);
-    const postDate = typeof data.date === 'string' ? data.date : data.date.toISOString().split('T')[0];
+    const postDate = typeof data.date === 'string' ? data.date : data.date.toISOString();
     const htmlContent = marked.parse(content);
     const excerpt = data.excerpt || content.slice(0, 200).replace(/[#*`_]/g, '') + '...';
     const readingTime = calculateReadingTime(content);
@@ -752,8 +752,9 @@ export function renderPage(url, options = {}) {
       </article>
     `;
 
+    const publishedAt = new Date(postMatch.date).toISOString();
     const extraMeta = `
-  <meta property="article:published_time" content="${postMatch.date}T00:00:00Z">
+  <meta property="article:published_time" content="${publishedAt}">
   <meta property="article:author" content="${site.name}">
   ${postMatch.categories.map(c => `<meta property="article:section" content="${c.name}">`).join('\n  ')}
 `;
@@ -762,8 +763,8 @@ export function renderPage(url, options = {}) {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": postMatch.title,
-      "datePublished": `${postMatch.date}T00:00:00Z`,
-      "dateModified": `${postMatch.date}T00:00:00Z`,
+      "datePublished": publishedAt,
+      "dateModified": publishedAt,
       "description": postMatch.excerpt,
       "mainEntityOfPage": {
         "@type": "WebPage",

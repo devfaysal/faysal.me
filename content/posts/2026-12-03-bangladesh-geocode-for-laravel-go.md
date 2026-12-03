@@ -1,6 +1,6 @@
 ---
 title: "Using Bangladesh Geocode with Laravel Go"
-date: "2026-12-03"
+date: "2026-12-03T09:35:30+06:00"
 slug: "bangladesh-geocode-for-laravel-go"
 categories: ["Programming"]
 excerpt: "Install my Bangladesh Geocode module for Laravel Go, query the districts of Dhaka, and try a bilingual address form backed by MySQL."
